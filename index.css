@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* The personal brand kit, applied through the existing Tailwind palette
+   so existing forms, dialogs, navigation, and service views retain their behavior. */
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --color-white: #FFFCF6;
+  --color-stone-50: #FAF6EE;
+  --color-stone-100: #EEE8DB;
+  --color-stone-200: #DDD6C6;
+  --color-stone-300: #C7BEAE;
+  --color-stone-400: #918A7F;
+  --color-stone-500: #6A665D;
+  --color-stone-600: #55524D;
+  --color-stone-700: #47473D;
+  --color-stone-800: #33372D;
+  --color-stone-900: #262523;
+  --color-stone-950: #171816;
+  --color-emerald-50: #EEF0E5;
+  --color-emerald-100: #DDE4CF;
+  --color-emerald-200: #C6D0B7;
+  --color-emerald-300: #B9C6A4;
+  --color-emerald-400: #A7B494;
+  --color-emerald-500: #788267;
+  --color-emerald-600: #59684A;
+  --color-emerald-700: #48573B;
+  --color-emerald-800: #3D4C31;
+  --color-emerald-950: #273323;
+  --color-amber-300: #E9CA78;
+}
+:root{--brand-ivory:#F6F1E7;--brand-ink:#262523;--brand-olive:#788267;--brand-gold:#E9CA78;--brand-rose:#B78380;--brand-serif:"The Seasons","Playfair Display",Georgia,serif}
+@layer base {
+  body {font-family:"DM Sans",system-ui,sans-serif;color:var(--brand-ink);background:var(--brand-ivory)}
+  h1,h2,h3,.font-display {letter-spacing:-.035em}
+  main section h2 {font-family:var(--brand-serif);font-weight:500;line-height:1.12}
+  .font-serif-accent {font-family:var(--brand-serif)}
+  .font-mono-code {font-family:'JetBrains Mono',monospace}
+  main section[id]{scroll-margin-top:86px}
+  :focus-visible{outline:2px solid #59684A;outline-offset:4px}
+}
+/* Brand-specific surface treatments override utility backgrounds. */
+  #about,#services,#skills{background:#FFFCF6}
+  #featured-case-study{background:#E5E9D9}
+  #work{background:#F6F1E7}
+  #contact{background:#F1E4DC;border-top:3px solid var(--brand-rose)}
+  #main-navbar{background:color-mix(in srgb,#F6F1E7 95%,transparent)}
+  #main-navbar #nav-brand-link>div:first-child{background:#788267;color:#FFFCF6;border-radius:50%}
+  #main-navbar nav{background:#EAE6D8;border-color:#D8D2C4}
+  #main-navbar nav a:hover{background:#FFFCF6}
+  #main-navbar #nav-contact-cta,#hero-cta-view-work{background:#262523;color:#F6F1E7}
+  #hero-cta-view-work:hover{background:#48573B}
+  #hero-cta-contact-me{background:transparent;border-color:#788267;color:#262523}
+  #hero-cta-contact-me:hover{background:#E4E9D8}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#EEE8DB}::-webkit-scrollbar-thumb{background:#788267;border-radius:5px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
